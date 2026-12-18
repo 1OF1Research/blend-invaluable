@@ -5,11 +5,11 @@ All web sources opened 2026-11-29. Nothing was sent or posted anywhere.
 
 ## Sources opened and figures taken
 
-1. **House record — BLNT V3 whitepaper review** (~/workspace/blendlens/blnt-v3-whitepaper-review-2026-11-28.md)
+1. **House record — BLNT V3 whitepaper review** (house record, 2026-11-28)
    - Curve verified at commit d6282566: 95% second kink; unscaled 500% third leg on Fixed Pool reserves (r_three); rate modifier bounded 0.1×–10×; max_util caps borrows only.
    - 0.2% protocol fee; 17-day backstop queue (Q4W_LOCK_TIME); 1 BLNT/sec emissions, 70/30 split; 152M launch = 2M premint + 74M backfill (434 claims) + 25M grants + 51M conversion reserve.
    - V3 changes unaudited — stated twice in the project's own paper; backfill claim storage rent ≈24 XLM observed live 2026-11-24.
-2. **House record — DMS money-research log** (~/workspace/goals/discord-and-x-dm-watcher/hidden_files/money-research.md)
+2. **House record — DMS money-research log** (house record, read 2026-11-27)
    - Blend Pools V2 TVL $97.78M (AlphaGrowth Top DeFi on Stellar, read 2026-11-27; −0.5% day, −3.4% 7d, −26.1% 30d). DefiLlama small-pools listing $34,264 same day. stellar.org borrowing-and-lending page cites $80M+ supplied.
    - BLNT V3: TVL $286,595 / active loans $296,597 (DefiLlama, 2026-11-27); daily TVL range $266,318–$293,663, Nov 15–27.
 3. **World Bank press release, 16 Jul 2025** (worldbank.org, opened in full)
